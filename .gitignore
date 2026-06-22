@@ -1,0 +1,149 @@
+# Logs
+*.log
+logs/
+*.log.*
+
+# Output directories
+output/
+results/
+scans/
+
+# Wordlists and payloads (optional - keep local)
+# wordlists/
+# payloads/
+# phishing/
+# stego/
+
+# Virtual environments
+venv/
+env/
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.swp
+*.swo
+*~
+.atom/
+.buildlog
+.history
+.svn/
+
+# OS
+.DS_Store
+Thumbs.db
+.directory
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+.~*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+
+# Config files (optional - be careful)
+# config.conf
+# config.ini
+# settings.json
+
+# Reports (optional - may want to keep)
+# reports/
+# *.html
+# *.pdf
+
+# Metasploit
+.msf4/
+.msf/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Node modules (if using JS)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Ruby
+.bundle/
+.ruby-version
+
+# Gemfile
+Gemfile.lock
+
+# Shell history
+.bash_history
+.zsh_history
+.fish_history
+
+# Sensitive files
+*.pem
+*.key
+*.pub
+*.crt
+*.cer
+*credentials*
+*secret*
+*password*
+*token*
+
+# Nmap
+nmap*.txt
+*.gnmap
+*.xml
+
+# Burp Suite
+burp_*.xml
+*.burp
+
+# Git
+.git/
+.gitignore
+
+# Vendor
+vendor/
+.vendor/
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.tgz
